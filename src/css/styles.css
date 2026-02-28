@@ -16,3 +16,60 @@
 @import url('./badges.css');
 @import url('./back-link.css');
 @import url('./footer.css');
+
+/* MY STYLES */
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+input,
+button {
+  padding: 6px 10px;
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* TIMER */
+
+.timer {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.field {
+  text-align: center;
+  min-width: 60px;
+}
+
+.value {
+  font-size: 2rem;
+  display: block;
+}
+
+.label {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* SNACKBAR */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 300px;
+  margin-bottom: 30px;
+}
+
+form label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
